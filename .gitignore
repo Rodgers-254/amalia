@@ -1,0 +1,48 @@
+# Environment files — NEVER commit
+.env
+.env.*
+*.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Test and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Streamlit secrets — NEVER commit
+.streamlit/secrets.toml
+.streamlit/
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Logs
+*.log
+logs/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Private data exports
+*.csv.gz
+private_*.parquet
+dump_*.json
+
+# Editor directories
+.vscode/
+.idea/
+
+# Build artefacts
+dist/
+build/
+*.egg-info/
